@@ -1,0 +1,385 @@
+[
+  {
+    "frame_id": "F-001",
+    "timestamp": "2026-12-03T06:15:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "north_perimeter",
+    "lat": 37.4219,
+    "lon": -122.0841,
+    "altitude_m": 28.5,
+    "speed_kmh": 18.0,
+    "battery_pct": 98.0,
+    "description": "Dawn perimeter sweep along north fence line; chain-link perimeter intact, clear visibility, no vehicles or personnel detected.",
+    "entities": []
+  },
+  {
+    "frame_id": "F-002",
+    "timestamp": "2026-12-03T07:30:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "parking_lot",
+    "lat": 37.4211,
+    "lon": -122.0835,
+    "altitude_m": 24.0,
+    "speed_kmh": 14.0,
+    "battery_pct": 94.0,
+    "description": "Silver Toyota Camry sedan entering visitor parking lot at 12 km/h and parking cleanly in bay B2.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "Silver Toyota Camry",
+        "color": "silver",
+        "make": "Toyota",
+        "model": "Camry",
+        "vehicle_class": "sedan",
+        "action": "parking",
+        "speed_est_kmh": 12.0,
+        "confidence": 0.96
+      }
+    ]
+  },
+  {
+    "frame_id": "F-003",
+    "timestamp": "2026-12-03T08:15:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "main_gate",
+    "lat": 37.4204,
+    "lon": -122.0848,
+    "altitude_m": 22.0,
+    "speed_kmh": 10.0,
+    "battery_pct": 91.0,
+    "description": "Blue Ford F150 pickup truck entering main gate checkpoint at 16 km/h; driver scanning contractor badge at intercom.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "Blue Ford F150",
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150",
+        "vehicle_class": "pickup truck",
+        "action": "entering",
+        "speed_est_kmh": 16.0,
+        "confidence": 0.97
+      }
+    ]
+  },
+  {
+    "frame_id": "F-004",
+    "timestamp": "2026-12-03T08:45:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "parking_lot",
+    "lat": 37.4210,
+    "lon": -122.0837,
+    "altitude_m": 25.0,
+    "speed_kmh": 15.0,
+    "battery_pct": 88.0,
+    "description": "Blue Ford F150 pickup truck parked in contractor bay 4 with engine off and driver walking toward maintenance annex.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "Blue Ford F150",
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150",
+        "vehicle_class": "pickup truck",
+        "action": "parked",
+        "speed_est_kmh": 0.0,
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "frame_id": "F-005",
+    "timestamp": "2026-12-03T09:40:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "loading_bay",
+    "lat": 37.4223,
+    "lon": -122.0828,
+    "altitude_m": 23.0,
+    "speed_kmh": 12.0,
+    "battery_pct": 85.0,
+    "description": "White FedEx delivery box truck reversing carefully to loading bay dock 2 at 10 km/h with hazard lights active.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "White FedEx Delivery Truck",
+        "color": "white",
+        "make": "FedEx",
+        "model": "Box Truck",
+        "vehicle_class": "delivery truck",
+        "action": "reversing",
+        "speed_est_kmh": 10.0,
+        "confidence": 0.96
+      }
+    ]
+  },
+  {
+    "frame_id": "F-006",
+    "timestamp": "2026-12-03T10:30:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "east_perimeter",
+    "lat": 37.4218,
+    "lon": -122.0819,
+    "altitude_m": 30.0,
+    "speed_kmh": 22.0,
+    "battery_pct": 81.0,
+    "description": "Routine patrol over east perimeter gravel road; gate sensor intact and zero unauthorized movement observed.",
+    "entities": []
+  },
+  {
+    "frame_id": "F-007",
+    "timestamp": "2026-12-03T11:20:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "loading_bay",
+    "lat": 37.4222,
+    "lon": -122.0829,
+    "altitude_m": 21.5,
+    "speed_kmh": 9.0,
+    "battery_pct": 77.0,
+    "description": "Yellow DHL courier van stopped at loading bay 1; authorized driver in high-visibility vest unloading parcels.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "Yellow DHL Courier Van",
+        "color": "yellow",
+        "make": "DHL",
+        "model": "Sprinter Van",
+        "vehicle_class": "delivery van",
+        "action": "unloading",
+        "speed_est_kmh": 0.0,
+        "confidence": 0.95
+      },
+      {
+        "entity_type": "person",
+        "label": "Driver in high-vis vest",
+        "color": "yellow",
+        "action": "unloading parcels",
+        "confidence": 0.92
+      }
+    ]
+  },
+  {
+    "frame_id": "F-008",
+    "timestamp": "2026-12-03T12:45:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "main_gate",
+    "lat": 37.4204,
+    "lon": -122.0848,
+    "altitude_m": 22.5,
+    "speed_kmh": 11.0,
+    "battery_pct": 73.0,
+    "description": "Blue Ford F150 pickup truck exiting main gate outbound toward access road at 18 km/h.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "Blue Ford F150",
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150",
+        "vehicle_class": "pickup truck",
+        "action": "exiting",
+        "speed_est_kmh": 18.0,
+        "confidence": 0.96
+      }
+    ]
+  },
+  {
+    "frame_id": "F-009",
+    "timestamp": "2026-12-03T13:30:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "loading_bay",
+    "lat": 37.4224,
+    "lon": -122.0827,
+    "altitude_m": 23.0,
+    "speed_kmh": 10.0,
+    "battery_pct": 70.0,
+    "description": "Warehouse forklift moving shrink-wrapped pallets across loading bay apron at 8 km/h.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "Orange Warehouse Forklift",
+        "color": "orange",
+        "make": "Toyota",
+        "model": "Forklift",
+        "vehicle_class": "utility vehicle",
+        "action": "moving pallets",
+        "speed_est_kmh": 8.0,
+        "confidence": 0.93
+      }
+    ]
+  },
+  {
+    "frame_id": "F-010",
+    "timestamp": "2026-12-03T14:35:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "main_gate",
+    "lat": 37.4204,
+    "lon": -122.0848,
+    "altitude_m": 22.0,
+    "speed_kmh": 12.0,
+    "battery_pct": 66.0,
+    "description": "Blue Ford F150 pickup truck re-entering main gate inbound at 19 km/h for a second visit today.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "Blue Ford F150",
+        "color": "blue",
+        "make": "Ford",
+        "model": "F150",
+        "vehicle_class": "pickup truck",
+        "action": "entering",
+        "speed_est_kmh": 19.0,
+        "confidence": 0.97
+      }
+    ]
+  },
+  {
+    "frame_id": "F-011",
+    "timestamp": "2026-12-03T16:10:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "main_gate",
+    "lat": 37.4205,
+    "lon": -122.0847,
+    "altitude_m": 21.0,
+    "speed_kmh": 18.0,
+    "battery_pct": 61.0,
+    "description": "Black Dodge Charger sedan speeding past main gate checkpoint at 46 km/h without stopping at security barrier.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "Black Dodge Charger",
+        "color": "black",
+        "make": "Dodge",
+        "model": "Charger",
+        "vehicle_class": "sedan",
+        "action": "speeding past barrier",
+        "speed_est_kmh": 46.0,
+        "confidence": 0.94
+      }
+    ]
+  },
+  {
+    "frame_id": "F-012",
+    "timestamp": "2026-12-03T18:05:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "parking_lot",
+    "lat": 37.4212,
+    "lon": -122.0836,
+    "altitude_m": 24.5,
+    "speed_kmh": 14.0,
+    "battery_pct": 56.0,
+    "description": "Site security golf cart patrolling south parking lot at 14 km/h as dusk perimeter floodlights switch on.",
+    "entities": [
+      {
+        "entity_type": "vehicle",
+        "label": "White Security Patrol Cart",
+        "color": "white",
+        "vehicle_class": "utility cart",
+        "action": "patrolling",
+        "speed_est_kmh": 14.0,
+        "confidence": 0.91
+      }
+    ]
+  },
+  {
+    "frame_id": "F-013",
+    "timestamp": "2026-12-03T20:20:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "west_perimeter",
+    "lat": 37.4215,
+    "lon": -122.0856,
+    "altitude_m": 29.0,
+    "speed_kmh": 20.0,
+    "battery_pct": 49.0,
+    "description": "Night thermal sweep along west warehouse perimeter; lighting nominal and no heat signatures near fence.",
+    "entities": []
+  },
+  {
+    "frame_id": "F-014",
+    "timestamp": "2026-12-03T22:30:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "main_gate",
+    "lat": 37.4204,
+    "lon": -122.0848,
+    "altitude_m": 23.0,
+    "speed_kmh": 8.0,
+    "battery_pct": 42.0,
+    "description": "Night watch verification at main gate; hydraulic barrier closed and locked, roadway completely clear.",
+    "entities": []
+  },
+  {
+    "frame_id": "F-015",
+    "timestamp": "2026-12-04T00:01:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "main_gate",
+    "lat": 37.4204,
+    "lon": -122.0848,
+    "altitude_m": 20.5,
+    "speed_kmh": 6.0,
+    "battery_pct": 35.0,
+    "description": "Person wearing dark hoodie standing motionless near main gate pedestrian turnstile at 00:01 after midnight.",
+    "entities": [
+      {
+        "entity_type": "person",
+        "label": "Person in dark hoodie",
+        "color": "dark",
+        "action": "standing near gate",
+        "confidence": 0.93
+      }
+    ]
+  },
+  {
+    "frame_id": "F-016",
+    "timestamp": "2026-12-04T00:02:15",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "main_gate",
+    "lat": 37.4204,
+    "lon": -122.0848,
+    "altitude_m": 19.5,
+    "speed_kmh": 4.0,
+    "battery_pct": 33.0,
+    "description": "Same person in dark hoodie pacing back and forth beside main gate card reader without badge access.",
+    "entities": [
+      {
+        "entity_type": "person",
+        "label": "Person in dark hoodie",
+        "color": "dark",
+        "action": "pacing",
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "frame_id": "F-017",
+    "timestamp": "2026-12-04T00:03:30",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "main_gate",
+    "lat": 37.4204,
+    "lon": -122.0848,
+    "altitude_m": 19.0,
+    "speed_kmh": 3.0,
+    "battery_pct": 31.0,
+    "description": "Person in dark hoodie loitering at main gate for over two minutes and inspecting perimeter gate latch.",
+    "entities": [
+      {
+        "entity_type": "person",
+        "label": "Person in dark hoodie",
+        "color": "dark",
+        "action": "loitering and inspecting lock",
+        "confidence": 0.96
+      }
+    ]
+  },
+  {
+    "frame_id": "F-018",
+    "timestamp": "2026-12-04T01:15:00",
+    "drone_id": "DRONE-ALPHA-01",
+    "zone": "north_perimeter",
+    "lat": 37.4219,
+    "lon": -122.0841,
+    "altitude_m": 26.0,
+    "speed_kmh": 19.0,
+    "battery_pct": 17.0,
+    "description": "Post-incident sweep complete; perimeter secure while drone battery drops to 17%, initiating return-to-dock.",
+    "entities": []
+  }
+]
